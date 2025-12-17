@@ -12,7 +12,7 @@ export const Header = () => {
       <div className="flex justify-between py-[20px] px-[25px] text-[18px] font-bold border-b relative">
         <div>
           <p>
-            Yum<span className="text-[#fbc531]">Food</span>
+            Cafe<span className="text-[#fbc531]">Aroma</span>
           </p>
         </div>
 
